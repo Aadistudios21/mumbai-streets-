@@ -1,0 +1,6 @@
+{
+  "name": "Bombay Streets",
+  "description": "Open-world 3D Indian street-action driving and exploration game set across golden-hour Marine Drive, Gateway Arch, and Bazaar Chowk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
